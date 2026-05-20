@@ -20,5 +20,5 @@ ISubscription sub3 = managerCreator.CreateSubscription();
 sub3.PrintDetails();
 
 Console.WriteLine("\nВсі типи підписок успішно створені!");
-Task5_Memento.Run();
+Task4_Strategy.Run();
 Console.ReadKey();
